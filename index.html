@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#14213d"><title>Version 2.0</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{--bg:#f4f5f8;--card:#fff;--ink:#14213d;--mute:#687087;--acc:#c95a12;--ok:#23854d;--line:#e3e6ee}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1220;--card:#181e31;--ink:#eef0f7;--mute:#9aa2ba;--acc:#f08a45;--ok:#3fbd78;--line:#2a3249}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif;padding-bottom:90px}
+main{max-width:520px;margin:auto;padding:16px}h1{margin:4px 0;font-size:24px}h2{font-size:17px;margin:0 0 6px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0}.m{color:var(--mute);font-size:14px}
+.row{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}.row:last-child{border:0}.row>.g{flex:1;min-width:0;overflow-wrap:anywhere}
+input[type=checkbox]{width:22px;height:22px;accent-color:var(--ok);flex:none}input:checked+span{text-decoration:line-through;color:var(--mute)}
+input:not([type=checkbox]),select,textarea{width:100%;padding:11px;margin:4px 0 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+button,a.b{display:inline-block;background:var(--acc);color:#fff;border:0;border-radius:10px;padding:10px 14px;font:inherit;font-weight:600;margin:6px 6px 0 0;text-decoration:none}
+button.s,a.s{background:transparent;color:var(--mute);border:1px solid var(--line);padding:4px 9px;margin:0;font-weight:400;font-size:14px;border-radius:8px;text-decoration:none}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.tabs button{background:var(--card);color:var(--ink);border:1px solid var(--line);margin:0;padding:7px 13px}.tabs button.on{background:var(--ink);color:var(--bg)}
+.bar{height:10px;background:var(--line);border-radius:9px;overflow:hidden;margin:6px 0}.bar i{display:block;height:100%;background:var(--ok)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.grid figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}.grid img{width:100%;aspect-ratio:1;object-fit:cover;display:block}.grid figcaption{padding:8px;font-size:14px;overflow-wrap:anywhere}
+.bar i.over{background:#d64545}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;background:none;color:var(--mute);border-radius:0;margin:0;padding:14px 0;font-size:14px}nav button.on{color:var(--acc)}
+dialog{width:min(92vw,460px);border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink)}dialog::backdrop{background:#0008}
+.big{font-size:20px;line-height:1.8;white-space:pre-wrap}
+</style></head><body><main id="app">Loading…</main><nav id="nav"></nav><dialog id="dlg"></dialog><script src="app.js"></script></body></html>
